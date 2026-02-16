@@ -1,0 +1,162 @@
+body{
+  background-color: lightsteelblue;
+  border:1px solid black;
+  border-radius: 7px;
+  line-height: 2;
+  color: maroon;
+}
+
+
+.Navbar{ 
+  width: 100%;
+  text-overflow: ellipsis;
+  background-color: slategray;
+  overflow: hidden;
+  list-style-type: none;
+  text-decoration: none;
+  color: white;
+}
+
+.Navbar > li {
+  display: inline-block;
+  padding: 10px;
+  margin: 0px;
+}
+
+nav{
+  width: 100%;
+  margin-top: 0px;
+  padding-top: 0px;
+  display: flex;
+}
+
+ul .Navbar li a:hover{
+  background-color: blanchedalmond;
+  color: black;
+  
+}
+
+.topnav-right {
+  display: block;
+  float:right;
+}
+
+.topnav-left{
+  float:left;
+}
+nav ul.Navbar li.dropdown{
+  display: none;
+}
+ a{
+    text-decoration: none;
+    color: inherit;
+  }
+
+@media screen and (max-width: 680px){
+  nav ul.Navbar li:not(:nth-child(1)){
+    display: none;
+  }
+  nav ul.Navbar li.dropdown{
+    display:block;
+    float: right;
+  }
+  nav ul.Navbar.responsive li.dropdown{
+    position: absolute;
+    top: 0px;
+    right:0px;
+  }
+  nav ul.Navbar.responsive {
+    position:relative ;
+  }
+  nav ul.Navbar.responsive li{
+    display: inline;
+    float: none;
+  }
+  nav ul.Navbar.responsive li a{
+    display:block;
+    text-align: left;
+  }
+}
+
+
+.heading{
+  text-align: center;
+  border: 1.5px solid black;
+  border-radius: 20px;
+  box-shadow: 5px 6px 4px #888888;
+}
+
+.Personal_Info{
+  text-align: center;
+}
+
+.First_Name{
+  display: inline-block;
+  padding:32px;
+  padding-right: 5px;
+  margin:0px 16px 5px 16px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  font-weight:700;
+  
+}
+
+.Last_Name{
+  display: inline-block;
+  padding:32px;
+  padding-right: 5px;
+  margin:0px 16px 5px 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-weight: 700;
+  
+}
+
+.Mobile_Number{
+  display: inline-block;
+  padding:32px;
+  padding-right: 5px;
+  margin:0px 1px 5px 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-weight: 700;
+  
+}
+
+
+
+label.Select_Date{
+  display:inline-block;
+  font-weight: 700;
+  margin-bottom: 2px;
+  padding: 10px 5px 10px 32px;
+}
+
+
+footer{
+  text-align:center;
+}
+
+.Submit_Button{
+  background-color:lightgrey;
+  font-weight: 900;
+  border: 1px solid black;
+  border-radius:20px;
+  justify-content:center;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 5px 5px 5px #888888;
+  margin: 10px;
+}
+
+
+input{
+  background-color: lightgrey;
+  color: black;
+  border:1px solid black;
+  border-radius: 8px;
+  box-shadow: 2px 4px 3px #888888;
+}
+
+
+

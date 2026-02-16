@@ -1,0 +1,77 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="/Mahakal-Lok/static/about.css">
+</head>
+
+<body>
+  
+  
+  
+  <nav>
+   <ul class="Navbar" id="dropdownClick">
+     
+     <li class="topnav-left"><a href="/Mahakal-Lok/templates/index.html">Home</a></li>
+  
+     <li class="topnav-left" ><a href="/Mahakal-Lok/templates/registration.html">E-Ticket Service</a></li>
+        
+     <li class="topnav-left"><a href="/Mahakal-Lok/templates/gallery.html">Gallery</a></li>
+     
+     <li class="topnav-left" ><a href="/Mahakal-Lok/templates/about.html">About Us</a></li>
+     
+     <li class="dropdown"><a href= "javascript:void(0);" onclick= "dropdownMenu();">&#9776;</a></li>
+     
+   </ul>
+ </nav>
+  
+  <h2 class="heading">About Us</h2>
+  
+     <center><img class= "firstImage" src="/Mahakal-Lok/static/download 74" width="95 px" height="95 px"></center>
+  
+  <p class="details">Ujjain Municipal Corporation is the governing body of the city of Ujjain in the Indian state of Madhya Pradesh. The municipal corporation consists of democratically elected members, is headed by a mayor and administers the city's infrastructure and public services. Members from the state's leading various political parties hold elected offices in the corporation. Municipal Corporation mechanism in India was introduced during British Rule with formation of municipal corporation in Madras (Chennai) in 1688, later followed by municipal corporations in Bombay (Mumbai) and Calcutta (Kolkata) by 1762. Ujjain Municipal Corporation is headed by Mayor of city and governed by Commissioner. Ujjain Municipal Corporation has been formed with functions to improve the infrastructure of town.</p>
+  
+  <hr>
+  <hr>
+ 
+ <h4 class="clickable">Contact Us</h4>
+ <h5 class="clickable">Visit Us</h5>
+ <p class="Contact_Details">Kshtrapati Shivaji Bhavan <br>
+  Agar Road, Ujjain - 456006 <br>
+  </p>
+  
+<div>
+  
+<h5 class="clickable">Email Us</h5>
+<p class="Contact_Details">nn.ujjain@mpurban.gov.in</p>
+
+<h5 class="clickable">Voice Call</h5>
+<p class="Contact_Details">0734-2535244</p>
+<p class="Contact_Details">0734-2550659</p>
+
+
+<script>
+  
+  function dropdownMenu() {
+    
+    var x = document.getElementById("dropdownClick");
+    
+    if (x.className === "Navbar"){
+      x.className += " responsive";
+    } 
+    
+    else{
+      x.className = "Navbar";
+    }
+  }
+  
+</script>
+
+</body>
+
+</html>

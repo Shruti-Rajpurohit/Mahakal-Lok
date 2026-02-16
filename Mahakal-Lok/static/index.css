@@ -1,0 +1,111 @@
+
+
+img.background{
+  position: fixed;
+  left: 0px; 
+  top: 0px; 
+  z-index: -1; 
+  width: 100%; 
+  height: 100%; 
+  -webkit-filter: blur(10px); 
+  filter: blur(10px);
+  }
+  
+  
+  body{
+  color: black;
+  text-align: center;
+  line-height: 2;
+  margin: 0;
+}
+
+  a{
+    text-decoration: none;
+    color: inherit;
+  }
+
+.firstImage{
+  border-radius: 50%;
+  display: block ;
+}
+summary{
+  background-color: slategrey;
+  color: whitesmoke;
+}
+
+.Navbar{ 
+  width: 100%;
+  text-overflow: ellipsis;
+  list-style-type: none;
+  background-color: slategray;
+  overflow: hidden;
+  color: white;
+ 
+}
+.Navbar > li {
+  display: inline-block;
+  padding: 10px;
+  margin: 0px;
+}
+
+nav{
+  width: 100%;
+  margin-top: 0px;
+  padding-top: 0px;
+  display: flex;
+}
+
+ul .Navbar li a:hover{
+  background-color: blanchedalmond;
+  color: black;
+  
+}
+
+.topnav-right {
+  display: block;
+  float:right;
+}
+
+.topnav-left{
+  float:left;
+}
+nav ul.Navbar li.dropdown{
+  display: none;
+}
+
+.clickable{
+  text-decoration: underline;
+  margin: 14px;
+}
+
+
+.Contact_Details{
+  margin:0px;
+}
+
+@media screen and (max-width: 680px){
+  nav ul.Navbar li:not(:nth-child(1)){
+    display: none;
+  }
+  nav ul.Navbar li.dropdown{
+    display:block;
+    float: right;
+  }
+  nav ul.Navbar.responsive li.dropdown{
+    position: absolute;
+    top: 0px;
+    right:0px;
+  }
+  nav ul.Navbar.responsive {
+    position:relative ;
+  }
+  nav ul.Navbar.responsive li{
+    display: inline;
+    float: none;
+  }
+  nav ul.Navbar.responsive li a{
+    display:block;
+    text-align: left;
+  }
+}
+

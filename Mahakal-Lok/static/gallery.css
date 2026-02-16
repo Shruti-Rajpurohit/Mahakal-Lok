@@ -1,0 +1,181 @@
+body{
+  background-color: lightsteelblue;
+  line-height:2;
+  border:1px solid black;
+  border-radius:7px;
+  color: maroon;
+}
+
+.Navbar{ 
+  width: 100%;
+  text-overflow: ellipsis;
+  background-color: slategray;
+  overflow: hidden;
+  list-style-type: none;
+  text-decoration: none;
+  color: white;
+}
+
+.Navbar > li {
+  display: inline-block;
+  padding: 10px;
+  margin: 0px;
+}
+
+nav{
+  width: 100%;
+  margin-top: 0px;
+  padding-top: 0px;
+  display: flex;
+}
+
+ul .Navbar li a:hover{
+  background-color: blanchedalmond;
+  color: black;
+  
+}
+
+.topnav-right {
+  display: block;
+  float:right;
+}
+
+.topnav-left{
+  float:left;
+}
+nav ul.Navbar li.dropdown{
+  display: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  @media screen and (max-width: 680px){
+  nav ul.Navbar li:not(:nth-child(1)){
+    display: none;
+  }
+  nav ul.Navbar li.dropdown{
+    display:block;
+    float: right;
+  }
+  nav ul.Navbar.responsive li.dropdown{
+    position: absolute;
+    top: 0px;
+    right:0px;
+  }
+  nav ul.Navbar.responsive {
+    position:relative ;
+  }
+  nav ul.Navbar.responsive li{
+    display: inline;
+    float: none;
+  }
+  nav ul.Navbar.responsive li a{
+    display:block;
+    text-align: left;
+  }
+}
+
+
+
+.heading{
+  text-align: center;
+  border: 1.5px solid black;
+  border-radius: 20px;
+  box-shadow: 5px 6px 4px #888888;
+}
+
+.Grid_Container{
+  display: grid;
+  grid-gap: 5px;
+}
+
+
+.background{
+  
+  position: absolute;
+  width:320px;
+  height: 70px;
+  z-index: -1;
+  -webkit-filter: blur(2px); 
+  filter: blur(2px);
+}
+
+img.images_left{
+  width: 45vw;
+  height:20vh;
+  margin:3px;
+  float: left;
+  border:1px solid black;
+}
+
+img.images_right{
+  width: 45vw;
+  height: 20vh;
+  margin:3px;
+  float: right;
+  border:1px solid black;
+}
+
+.Grid_Item{
+  display: grid;
+  justify-content: center;
+  grid-template-rows: 80px;
+  padding: 10px;
+  font-weight:600;
+  border: 1px solid black;
+  border-radius: 20px;
+  box-shadow: 5px 6px 4px #888888;
+  margin:10px;
+}
+
+#Corridor_Images{
+  display: none;
+}
+
+#Inauguration_Images{
+  display: none;
+}
+
+#Statues_Images{
+  display: none;
+}
+#Stambhas_Images{
+  display: none;
+}
+#Temple_Images{
+  display: none;
+}
+
+
+
+@media screen and (min-width: 680px){
+  
+  
+  .background{
+    position: absolute;
+    width:850px;
+    height: 70px;
+    z-index: -1;
+    -webkit-filter: blur(2px); 
+    filter: blur(2px);
+    padding-left: 30px;
+    padding-right: 15px;
+  }
+  
+  img.images_left{
+    width:30vw;
+    height: 20vh;
+    float: none;
+    margin : 6px;
+  }
+  
+  img.images_right{
+    width: 30vw;
+    height: 20vh;
+    float:none;
+    margin : 6px;
+  }
+}
